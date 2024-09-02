@@ -3,7 +3,7 @@
 This page provides an example of how to link to another page within the wiki.
 
 === Linking to the "Sample" Page ===
-You can easily link to the [[Sample|Sample Page]] by using the internal link syntax. This link will take you directly to the "Sample" page.
+You can easily link to the [[Sample]] by using the internal link syntax. This link will take you directly to the "Sample" page.
 
 Alternatively, you can link like this: [[Sample]]. This will display the link as "Sample" without any additional text.
 
