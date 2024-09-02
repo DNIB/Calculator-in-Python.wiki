@@ -1,0 +1,68 @@
+== Sample MediaWiki Page ==
+
+Welcome to this example of a MediaWiki page. This page demonstrates some basic formatting options available in MediaWiki.
+
+=== Headers ===
+MediaWiki supports different levels of headers:
+* This is a level 3 header
+* Below is a level 4 header
+
+==== Level 4 Header ====
+You can go even deeper with header levels.
+
+=== Text Formatting ===
+You can use different types of text formatting:
+* '''Bold text'''
+* ''Italic text''
+* '''''Bold and italic text'''''
+
+=== Links ===
+You can create links to other pages within the wiki or to external sites:
+* [[Main Page]] - Link to another page in the wiki
+* [https://www.wikipedia.org Wikipedia] - Link to an external website
+
+=== Lists ===
+MediaWiki supports both unordered and ordered lists:
+* Unordered list item 1
+* Unordered list item 2
+** Nested unordered list item
+
+# Ordered list item 1
+# Ordered list item 2
+
+=== Images ===
+You can display images using the following syntax:
+[[File:Example.jpg|thumb|Caption for the example image]]
+
+=== Tables ===
+Here’s a simple table:
+
+{| class="wikitable"
+|-
+! Header 1 !! Header 2 !! Header 3
+|-
+| Row 1, Cell 1 || Row 1, Cell 2 || Row 1, Cell 3
+|-
+| Row 2, Cell 1 || Row 2, Cell 2 || Row 2, Cell 3
+|}
+
+=== Templates ===
+Templates can be used to standardize content. For example, an infobox template:
+{{Infobox
+| title = Sample Infobox
+| label1 = First field
+| data1 = Sample data
+| label2 = Second field
+| data2 = More sample data
+}}
+
+=== References ===
+You can cite references:
+<ref>This is a sample reference.</ref>
+
+== See Also ==
+* [[Another Page]]
+* [https://www.mediawiki.org MediaWiki Documentation]
+
+== References ==
+<references />
