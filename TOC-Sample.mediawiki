@@ -1,8 +1,6 @@
 == Example Page with Aligned TOC ==
 
-<div style="float: right; width: 30%; text-align: left;">
-__TOC__
-</div>
+<div style="float:right;">__TOC__</div>
 
 This is an example of how to align the Table of Contents (TOC) to the right side of the page. By using the `float: right` property, the TOC appears on the right while the rest of the content flows around it.
 
